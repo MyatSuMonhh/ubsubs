@@ -59,4 +59,4 @@ def ticketing_agent():
     return jsonify(result), 200, {'Content-Type': 'application/json'}
 
 if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=5000)
+    app.run(debug=False)
